@@ -5,7 +5,7 @@
 
 - 💼 Operations and Systems Associate @ Wizard of HCM.
 - 🎓 Computer Engineering graduate from Goa College of Engineering.
-- 🛠️ I build software and contribute to open-source projects, with interests in AI, agentic AI, developer tooling and automation.
+- 🛠️ I build software and contribute to open-source projects, with interests in core and agentic AI, dev tooling and automation.
 - 📱 I maintain [Povitr Pustok](https://github.com/AlexJoaquimPereira/PovitrPustok).
 - 🤝 I contribute upstream to projects such as CADCraft and Craft Anything.
 - 🌱 Currently exploring Workday HCM and new approaches to AI-assisted engineering.
