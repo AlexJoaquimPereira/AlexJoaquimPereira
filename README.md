@@ -3,11 +3,13 @@
 <!--- <p align="left"> <img src="https://komarev.com/ghpvc/?username=alexjoaquimpereira&label=Profile%20views&color=0e75b6&style=flat" alt="alexjoaquimpereira" /> </p> --->
 <!--- <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=alexjoaquimpereira" alt="alexjoaquimpereira" /></a> </p> --->
 
-- 🙋‍♂️ A motivated, curious engineer seeking to leverage my skills in software engineering to contribute to innovative solutions.
-- 🌱 I’ve currently graduated Computer Engineering at Goa College of Engineering.
-- 👀 Exploring my interests with **Python, JavaScript, and Artificial Intelligence and Agentic AI!**
-- 🤝 I’m looking to collaborate on a few open-source projects I have planned out.
-- 💆‍♂️ I enjoy participating in quizzes & trivia, UI/UX, competitive coding, writing articles, and singing & playing classics.
+- 💼 Operations and Systems Associate @ Wizard of HCM.
+- 🎓 Computer Engineering graduate from Goa College of Engineering.
+- 🛠️ I build software and contribute to open-source projects, with interests in AI, agentic AI, developer tooling and automation.
+- 📱 I maintain [Povitr Pustok](https://github.com/AlexJoaquimPereira/PovitrPustok).
+- 🤝 I contribute upstream to projects such as CADCraft and Craft Anything.
+- 🌱 Currently exploring Workday HCM and new approaches to AI-assisted engineering.
+- 💆‍♂️ Beyond code, I enjoy quizzes, trivia, UI/UX, writing and music.
 <!--- - 📫 Find out more about me through my [**Linktree!**](https://linktr.ee/alexjoaquimpereira) --->
 
 ---
