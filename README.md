@@ -1,8 +1,8 @@
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AlexJoaquimPereira/AlexJoaquimPereira/main/assets/magi/header-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AlexJoaquimPereira/AlexJoaquimPereira/main/assets/magi/header-light.svg">
-    <img alt="Alex Joaquim Pereira — Systems, software and open source" src="https://raw.githubusercontent.com/AlexJoaquimPereira/AlexJoaquimPereira/main/assets/magi/header-light.svg" width="860">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AlexJoaquimPereira/AlexJoaquimPereira/main/assets/magi/header-dark.svg?v=titlecard">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AlexJoaquimPereira/AlexJoaquimPereira/main/assets/magi/header-light.svg?v=titlecard">
+    <img alt="Alex Joaquim Pereira" src="https://raw.githubusercontent.com/AlexJoaquimPereira/AlexJoaquimPereira/main/assets/magi/header-light.svg?v=titlecard" width="860">
   </picture>
 </div>
 
@@ -29,14 +29,14 @@ Hey folks! I'm Alex, an **Operations and Systems Associate at Wizard of HCM** an
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-vercel-seven.vercel.app/api?username=AlexJoaquimPereira&amp;hide_border=false&amp;disable_animations=true&amp;bg_color=10181C&amp;title_color=F6A94F&amp;text_color=E7EFE8&amp;icon_color=83D9B0&amp;border_color=405753&amp;custom_title=MELCHIOR-1%20%2F%20ACTIVITY&amp;show_icons=true&amp;rank_icon=github&amp;hide_rank=false&amp;line_height=41">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-vercel-seven.vercel.app/api?username=AlexJoaquimPereira&amp;hide_border=false&amp;disable_animations=true&amp;bg_color=F7F4EB&amp;title_color=9A4B0C&amp;text_color=202F34&amp;icon_color=23664F&amp;border_color=AAB7AB&amp;custom_title=MELCHIOR-1%20%2F%20ACTIVITY&amp;show_icons=true&amp;rank_icon=github&amp;hide_rank=false&amp;line_height=41">
-    <img alt="Melchior-1: Alex's GitHub statistics" src="https://github-readme-stats-vercel-seven.vercel.app/api?username=AlexJoaquimPereira&amp;hide_border=false&amp;disable_animations=true&amp;bg_color=F7F4EB&amp;title_color=9A4B0C&amp;text_color=202F34&amp;icon_color=23664F&amp;border_color=AAB7AB&amp;custom_title=MELCHIOR-1%20%2F%20ACTIVITY&amp;show_icons=true&amp;rank_icon=github&amp;hide_rank=false&amp;line_height=41" width="365" height="227" align="top">
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-vercel-seven.vercel.app/api?username=AlexJoaquimPereira&amp;hide_border=false&amp;disable_animations=true&amp;bg_color=10181C&amp;title_color=F6A94F&amp;text_color=E7EFE8&amp;icon_color=83D9B0&amp;border_color=405753&amp;custom_title=Melchior-1%20%2F%20Activity&amp;show_icons=true&amp;rank_icon=github&amp;hide_rank=false&amp;line_height=41&amp;text_bold=false">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-vercel-seven.vercel.app/api?username=AlexJoaquimPereira&amp;hide_border=false&amp;disable_animations=true&amp;bg_color=FFFFFF&amp;title_color=8D2630&amp;text_color=24292F&amp;icon_color=4F6B57&amp;border_color=D0D7DE&amp;custom_title=Melchior-1%20%2F%20Activity&amp;show_icons=true&amp;rank_icon=github&amp;hide_rank=false&amp;line_height=41&amp;text_bold=false">
+    <img alt="Melchior-1: Alex's GitHub statistics" src="https://github-readme-stats-vercel-seven.vercel.app/api?username=AlexJoaquimPereira&amp;hide_border=false&amp;disable_animations=true&amp;bg_color=FFFFFF&amp;title_color=8D2630&amp;text_color=24292F&amp;icon_color=4F6B57&amp;border_color=D0D7DE&amp;custom_title=Melchior-1%20%2F%20Activity&amp;show_icons=true&amp;rank_icon=github&amp;hide_rank=false&amp;line_height=41&amp;text_bold=false" width="365" height="227" align="top">
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-vercel-seven.vercel.app/api/top-langs?username=AlexJoaquimPereira&amp;hide_border=false&amp;disable_animations=true&amp;bg_color=10181C&amp;title_color=F6A94F&amp;text_color=E7EFE8&amp;icon_color=83D9B0&amp;border_color=405753&amp;custom_title=BALTHASAR-2%20%2F%20LANGUAGES&amp;locale=en&amp;layout=compact&amp;langs_count=12&amp;card_width=467&amp;size_weight=0.5&amp;count_weight=0.5&amp;exclude_repo=github-readme-stats-vercel">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-vercel-seven.vercel.app/api/top-langs?username=AlexJoaquimPereira&amp;hide_border=false&amp;disable_animations=true&amp;bg_color=F7F4EB&amp;title_color=9A4B0C&amp;text_color=202F34&amp;icon_color=23664F&amp;border_color=AAB7AB&amp;custom_title=BALTHASAR-2%20%2F%20LANGUAGES&amp;locale=en&amp;layout=compact&amp;langs_count=12&amp;card_width=467&amp;size_weight=0.5&amp;count_weight=0.5&amp;exclude_repo=github-readme-stats-vercel">
-    <img alt="Balthasar-2: Alex's GitHub top languages" src="https://github-readme-stats-vercel-seven.vercel.app/api/top-langs?username=AlexJoaquimPereira&amp;hide_border=false&amp;disable_animations=true&amp;bg_color=F7F4EB&amp;title_color=9A4B0C&amp;text_color=202F34&amp;icon_color=23664F&amp;border_color=AAB7AB&amp;custom_title=BALTHASAR-2%20%2F%20LANGUAGES&amp;locale=en&amp;layout=compact&amp;langs_count=12&amp;card_width=467&amp;size_weight=0.5&amp;count_weight=0.5&amp;exclude_repo=github-readme-stats-vercel" width="365" height="227" align="top">
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-vercel-seven.vercel.app/api/top-langs?username=AlexJoaquimPereira&amp;hide_border=false&amp;disable_animations=true&amp;bg_color=10181C&amp;title_color=F6A94F&amp;text_color=E7EFE8&amp;icon_color=83D9B0&amp;border_color=405753&amp;custom_title=Balthasar-2%20%2F%20Languages&amp;locale=en&amp;layout=compact&amp;langs_count=12&amp;card_width=467&amp;size_weight=0.5&amp;count_weight=0.5&amp;exclude_repo=github-readme-stats-vercel">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-vercel-seven.vercel.app/api/top-langs?username=AlexJoaquimPereira&amp;hide_border=false&amp;disable_animations=true&amp;bg_color=FFFFFF&amp;title_color=8D2630&amp;text_color=24292F&amp;icon_color=4F6B57&amp;border_color=D0D7DE&amp;custom_title=Balthasar-2%20%2F%20Languages&amp;locale=en&amp;layout=compact&amp;langs_count=12&amp;card_width=467&amp;size_weight=0.5&amp;count_weight=0.5&amp;exclude_repo=github-readme-stats-vercel">
+    <img alt="Balthasar-2: Alex's GitHub top languages" src="https://github-readme-stats-vercel-seven.vercel.app/api/top-langs?username=AlexJoaquimPereira&amp;hide_border=false&amp;disable_animations=true&amp;bg_color=FFFFFF&amp;title_color=8D2630&amp;text_color=24292F&amp;icon_color=4F6B57&amp;border_color=D0D7DE&amp;custom_title=Balthasar-2%20%2F%20Languages&amp;locale=en&amp;layout=compact&amp;langs_count=12&amp;card_width=467&amp;size_weight=0.5&amp;count_weight=0.5&amp;exclude_repo=github-readme-stats-vercel" width="365" height="227" align="top">
   </picture>
 </div>
 
@@ -45,9 +45,9 @@ Hey folks! I'm Alex, an **Operations and Systems Associate at Wizard of HCM** an
 <div align="center">
   <a href="https://alexjoaquimpereira.github.io/">
     <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AlexJoaquimPereira/AlexJoaquimPereira/main/assets/magi/motto-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AlexJoaquimPereira/AlexJoaquimPereira/main/assets/magi/motto-light.svg">
-    <img alt="God's In His Heaven. All's Right With The World." src="https://raw.githubusercontent.com/AlexJoaquimPereira/AlexJoaquimPereira/main/assets/magi/motto-light.svg" width="600">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AlexJoaquimPereira/AlexJoaquimPereira/main/assets/magi/motto-dark.svg?v=titlecard">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AlexJoaquimPereira/AlexJoaquimPereira/main/assets/magi/motto-light.svg?v=titlecard">
+    <img alt="God's In His Heaven. All's Right With The World." src="https://raw.githubusercontent.com/AlexJoaquimPereira/AlexJoaquimPereira/main/assets/magi/motto-light.svg?v=titlecard" width="800">
   </picture>
   </a>
 </div>
