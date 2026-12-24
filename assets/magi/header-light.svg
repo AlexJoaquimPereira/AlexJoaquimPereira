@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="166" viewBox="0 0 860 166" role="img" aria-labelledby="title desc">
+<title id="title">Alex Joaquim Pereira — MAGI Personal Archive</title><desc id="desc">Original amber and mint instrument-panel banner with three geometric MAGI system nodes.</desc>
+<defs><pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M 22 0 H 0 V 22" fill="none" stroke="#D7DBCE" stroke-width="1"/></pattern></defs>
+<path d="M12 1 H848 L859 12 V154 L848 165 H12 L1 154 V12 Z" fill="#F7F4EB" stroke="#AAB7AB" stroke-width="1.5"/>
+<path d="M1 12 L12 1 H216" stroke="#9A4B0C" fill="none" stroke-width="2.5"/>
+<path d="M859 154 L848 165 H644" stroke="#23664F" fill="none" stroke-width="2.5"/>
+<path d="M620 2 H848 L858 13 V153 L847 164 H620 Z" fill="url(#grid)" opacity=".8"/>
+<path d="M611 15 V151" stroke="#AAB7AB" stroke-dasharray="3 5"/>
+<g font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace">
+<text x="28" y="29" fill="#9A4B0C" font-size="13" font-weight="700" letter-spacing="1.8">MAGI // PERSONAL ARCHIVE</text>
+<rect x="28" y="42" width="48" height="3" fill="#9A4B0C"/><rect x="80" y="42" width="22" height="3" fill="#23664F"/><path d="M108 43.5 H580" stroke="#AAB7AB" stroke-width="1"/>
+<text x="28" y="92" fill="#202F34" font-size="39" font-weight="700" font-family="Arial, Helvetica, sans-serif" letter-spacing="-.8">Alex Joaquim Pereira</text>
+<text x="29" y="120" fill="#526366" font-size="14" letter-spacing=".15">SYSTEMS  /  SOFTWARE  /  OPEN SOURCE</text>
+<text x="29" y="147" fill="#23664F" font-size="11" font-weight="700" letter-spacing="1.4">OPERATOR: AJP</text>
+<circle cx="132" cy="143" r="3" fill="#23664F"/>
+<text x="142" y="147" fill="#526366" font-size="11" letter-spacing=".5">SYNCHRONIZATION STABLE</text>
+<path d="M741 45 L680 105 H802 Z" stroke="#AAB7AB" stroke-width="1.5" stroke-dasharray="4 4" fill="none"/>
+<g stroke-width="1.4" fill="#EEEBE0">
+<path d="M706 21 H776 L789 43 L776 65 H706 L693 43 Z" stroke="#9A4B0C"/>
+<path d="M645 82 H715 L728 104 L715 126 H645 L632 104 Z" stroke="#23664F"/>
+<path d="M767 82 H837 L850 104 L837 126 H767 L754 104 Z" stroke="#AAB7AB"/>
+</g>
+<g font-size="12" font-weight="700" text-anchor="middle"><text x="741" y="39" fill="#9A4B0C">01</text><text x="680" y="100" fill="#23664F">02</text><text x="802" y="100" fill="#202F34">03</text></g>
+<g font-size="8.7" text-anchor="middle" fill="#526366"><text x="741" y="53">MELCHIOR</text><text x="680" y="114">BALTHASAR</text><text x="802" y="114">CASPER</text></g>
+<text x="741" y="148" fill="#9A4B0C" font-size="10" font-weight="700" letter-spacing="2" text-anchor="middle">LOGIC / 01–03</text>
+</g></svg>
