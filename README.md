@@ -18,7 +18,7 @@ Hey folks! I'm Alex, an **Operations and Systems Associate at Wizard of HCM** an
 
 **Connect with me:**
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-8D2630?style=for-the-badge)](https://alexjoaquimpereira.github.io/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-8D2630?style=for-the-badge)](https://linkedin.com/in/alex-joaquim-pereira) [![Exercism](https://img.shields.io/badge/Exercism-8D2630?style=for-the-badge&logo=exercism&logoColor=FFFFFF)](https://exercism.org/profiles/AlexJoaquimPereira) [![CodeChef](https://img.shields.io/badge/CodeChef-8D2630?style=for-the-badge&logo=codechef&logoColor=FFFFFF)](https://www.codechef.com/users/alexpereira)
+[![Portfolio](https://img.shields.io/badge/Portfolio-8D2630?style=for-the-badge)](https://alexjoaquimpereira.github.io/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-8D2630?style=for-the-badge)](https://linkedin.com/in/alex-joaquim-pereira) [![npm](https://img.shields.io/badge/npm-8D2630?style=for-the-badge&logo=npm&logoColor=FFFFFF)](https://www.npmjs.com/~alexjoaquimpereira) [![Hugging Face](https://img.shields.io/badge/Hugging%20Face-8D2630?style=for-the-badge&logo=huggingface&logoColor=FFFFFF)](https://huggingface.co/AlexJoaquimPereira)
 
 ## 02 / Languages & tools
 
@@ -33,6 +33,10 @@ Hey folks! I'm Alex, an **Operations and Systems Associate at Wizard of HCM** an
 **QA & automation:**
 
 [![Selenium WebDriver](https://img.shields.io/badge/Selenium%20WebDriver-293238?style=flat-square&logo=selenium&logoColor=F6A94F)](https://www.selenium.dev/documentation/webdriver/) [![Cucumber (BDD)](https://img.shields.io/badge/Cucumber%20%28BDD%29-293238?style=flat-square&logo=cucumber&logoColor=F6A94F)](https://cucumber.io/docs/cucumber/)
+
+**AI and coding tools:**
+
+[![VS Code](https://img.shields.io/badge/VS%20Code-81372D?style=flat-square)](https://code.visualstudio.com/) [![Eclipse](https://img.shields.io/badge/Eclipse-81372D?style=flat-square&logo=eclipseide&logoColor=F5C9A8)](https://www.eclipse.org/ide/) [![OpenCode](https://img.shields.io/badge/OpenCode-81372D?style=flat-square&logo=opencode&logoColor=F5C9A8)](https://opencode.ai/) [![Codex](https://img.shields.io/badge/Codex-81372D?style=flat-square)](https://openai.com/codex/)
 
 **Currently exploring:**
 
