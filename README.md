@@ -16,14 +16,27 @@ Hey folks! I'm Alex, an **Operations and Systems Associate at Wizard of HCM** an
 - 🤝 I enjoy maintaining open-source software, contributing upstream, and exploring new approaches to AI-assisted engineering.
 - 💆‍♂️ Beyond code, I enjoy quizzes, trivia, UI/UX, writing, and music.
 
-**Connect with me:** [Portfolio](https://alexjoaquimpereira.github.io/) · [LinkedIn](https://linkedin.com/in/alex-joaquim-pereira) · [Exercism](https://exercism.org/profiles/AlexJoaquimPereira) · [CodeChef](https://www.codechef.com/users/alexpereira)
+**Connect with me:**
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-8D2630?style=for-the-badge)](https://alexjoaquimpereira.github.io/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-8D2630?style=for-the-badge)](https://linkedin.com/in/alex-joaquim-pereira) [![Exercism](https://img.shields.io/badge/Exercism-8D2630?style=for-the-badge&logo=exercism&logoColor=FFFFFF)](https://exercism.org/profiles/AlexJoaquimPereira) [![CodeChef](https://img.shields.io/badge/CodeChef-8D2630?style=for-the-badge&logo=codechef&logoColor=FFFFFF)](https://www.codechef.com/users/alexpereira)
 
 ## 02 / Languages & tools
 
-- **Languages:** [C](https://www.iso.org/standard/74528.html) · [C++](https://isocpp.org/) · [Java](https://www.java.com/en/) · [Python](https://www.python.org/) · [JavaScript](https://ecma-international.org/technical-committees/tc39/) · [Kotlin](https://www.kotlinlang.org/) · [Rust](https://www.rust-lang.org/)
-- **Web & UI:** [HTML](https://html.spec.whatwg.org/multipage/) · [CSS](https://drafts.csswg.org/) · [React](https://react.dev/) · [React Native](https://reactnative.dev/) · [Jetpack Compose](https://developer.android.com/compose)
-- **QA & automation:** [Selenium WebDriver](https://www.selenium.dev/documentation/webdriver/) · [Cucumber (BDD)](https://cucumber.io/docs/cucumber/)
-- **Currently exploring:** Workday HCM · Workday Integrations · Agentic AI
+**Languages:**
+
+[![C](https://img.shields.io/badge/C-48365E?style=flat-square&logo=c&logoColor=C6E8A7)](https://www.iso.org/standard/74528.html) [![C++](https://img.shields.io/badge/C%2B%2B-48365E?style=flat-square&logo=cplusplus&logoColor=C6E8A7)](https://isocpp.org/) [![Java](https://img.shields.io/badge/Java-48365E?style=flat-square&logo=openjdk&logoColor=C6E8A7)](https://www.java.com/en/) [![Python](https://img.shields.io/badge/Python-48365E?style=flat-square&logo=python&logoColor=C6E8A7)](https://www.python.org/) [![JavaScript](https://img.shields.io/badge/JavaScript-48365E?style=flat-square&logo=javascript&logoColor=C6E8A7)](https://ecma-international.org/technical-committees/tc39/) [![Kotlin](https://img.shields.io/badge/Kotlin-48365E?style=flat-square&logo=kotlin&logoColor=C6E8A7)](https://www.kotlinlang.org/) [![Rust](https://img.shields.io/badge/Rust-48365E?style=flat-square&logo=rust&logoColor=C6E8A7)](https://www.rust-lang.org/)
+
+**Web & UI:**
+
+[![HTML](https://img.shields.io/badge/HTML-365649?style=flat-square&logo=html5&logoColor=E7EFE8)](https://html.spec.whatwg.org/multipage/) [![CSS](https://img.shields.io/badge/CSS-365649?style=flat-square&logo=css&logoColor=E7EFE8)](https://drafts.csswg.org/) [![React](https://img.shields.io/badge/React-365649?style=flat-square&logo=react&logoColor=E7EFE8)](https://react.dev/) [![React Native](https://img.shields.io/badge/React%20Native-365649?style=flat-square&logo=react&logoColor=E7EFE8)](https://reactnative.dev/) [![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-365649?style=flat-square&logo=jetpackcompose&logoColor=E7EFE8)](https://developer.android.com/compose)
+
+**QA & automation:**
+
+[![Selenium WebDriver](https://img.shields.io/badge/Selenium%20WebDriver-293238?style=flat-square&logo=selenium&logoColor=F6A94F)](https://www.selenium.dev/documentation/webdriver/) [![Cucumber (BDD)](https://img.shields.io/badge/Cucumber%20%28BDD%29-293238?style=flat-square&logo=cucumber&logoColor=F6A94F)](https://cucumber.io/docs/cucumber/)
+
+**Currently exploring:**
+
+![Workday HCM](https://img.shields.io/badge/Workday%20HCM-293238?style=flat-square) ![Workday Integrations](https://img.shields.io/badge/Workday%20Integrations-293238?style=flat-square) ![Agentic AI](https://img.shields.io/badge/Agentic%20AI-293238?style=flat-square)
 
 ## 03 / GitHub statistics
 
