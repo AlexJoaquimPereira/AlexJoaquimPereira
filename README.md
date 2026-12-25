@@ -107,7 +107,7 @@ SOFTWARE.
 <p align="center"><sub>Live GitHub activity, language statistics and contribution timeline · <a href="https://github.com/AlexJoaquimPereira?tab=repositories">Browse repositories</a></sub></p>
 
 <div align="center">
-  <a href="https://alexjoaquimpereira.github.io/">
+  <a href="https://www.youtube.com/watch?v=nU21rCWkuJw">
     <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AlexJoaquimPereira/AlexJoaquimPereira/main/assets/magi/motto-dark.svg?v=titlecard">
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AlexJoaquimPereira/AlexJoaquimPereira/main/assets/magi/motto-light.svg?v=titlecard">
