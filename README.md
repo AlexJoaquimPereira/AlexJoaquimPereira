@@ -8,7 +8,7 @@
 
 ## 01 / About me
 
-Hey folks! I'm Alex, an **Operations and Systems Associate at Wizard of HCM** and a Computer Engineering graduate from Goa College of Engineering.
+Hey folks! I'm Alex, an **Operations and Systems Associate at Wizard of HCM** and a Computer Engineering grad from Goa College of Engineering.
 
 - 🛠️ I build software and contribute to open-source projects, with interests in core AI, agentic AI, developer tooling, and automation.
 - 🌱 I'm currently learning **Workday HCM and Workday Integrations**, especially how agentic AI can help orchestrate integration workflows, automate repetitive tasks, and support reliable exception handling.
