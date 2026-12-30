@@ -11,7 +11,7 @@
 Hey folks! I'm Alex, an **Operations and Systems Associate at Wizard of HCM** and a Computer Engineering grad from Goa College of Engineering.
 
 - 🛠️ I build software and contribute to open-source projects, with interests in core AI, agentic AI, developer tooling, and automation.
-- 🌱 I'm currently learning **Workday HCM and Workday Integrations**, especially how agentic AI can help orchestrate integration workflows, automate repetitive tasks, and support reliable exception handling.
+- 🌱 I'm currently learning **Workday HCM** and **Workday Integrations**, especially how agentic AI can help orchestrate integration workflows, automate repetitive tasks, and support reliable exception handling in Workday.
 - 💻 My engineering background spans software development, QA and test automation, and cross-platform applications.
 - 🤝 I enjoy maintaining open-source software, contributing upstream, and exploring new approaches to AI-assisted engineering.
 - 💆‍♂️ Beyond code, I enjoy quizzes, trivia, UI/UX, writing, and music.
